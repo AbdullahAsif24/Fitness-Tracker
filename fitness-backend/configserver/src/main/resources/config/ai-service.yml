@@ -4,7 +4,7 @@ server:
 spring:
   data:
     mongodb:
-      uri: mongodb+srv://abdullah:admin@cluster0.qud3y82.mongodb.net/?appName=Cluster0
+      uri: 
       database: fitnessrecommendation
   rabbitmq:
     host: localhost

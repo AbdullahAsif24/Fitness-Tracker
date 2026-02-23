@@ -3,7 +3,7 @@ spring:
     name: activity-service
   data:
     mongodb:
-      uri: mongodb+srv://abdullah:admin123@activityservicecluster.ygec11v.mongodb.net/?appName=ActivityServiceCluster
+      uri: 
   rabbitmq:
     host: localhost
     port: 5672
